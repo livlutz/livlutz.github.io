@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portfolio of Lívia Lutz dos Santos, computer science graduate and MSc researcher.">
     <title>Lívia Lutz dos Santos | Computer Science</title>
+    <base target="_blank">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <script src="theme.js"></script>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,6 +21,10 @@
             <a href="#skills">Skills</a>
             <a href="#contact">Contact</a>
         </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true">
+            <span class="theme-icon" aria-hidden="true">☼</span>
+            <span class="theme-label">Light</span>
+        </button>
     </header>
 
     <main id="home">
@@ -28,6 +35,7 @@
                 <p class="hero-description">
                     Computer Science graduate from PUC-Rio with cumulative GPA 8.5/10, currently pursuing a Master's degree in Computer Science at PUC-Rio with emphasis on human-centred visual computing and human-computer interaction. Professionally trained ENG &lt;&gt; PT interpreter and translator. Open to work full-time in software development.
                 </p>
+                <p class="availability"><span aria-hidden="true"></span>Open to work · available for full-time roles</p>
                 <div class="hero-actions">
                     <a class="button button-primary" href="mailto:liviatlutz385@gmail.com">Email me</a>
                     <a class="button button-outline" href="https://github.com/livlutz" target="_blank" rel="noreferrer">GitHub</a>
@@ -60,7 +68,6 @@
 
         <section class="content-section" id="experience">
             <div class="section-heading">
-                <p class="section-number">01</p>
                 <h2>Experience</h2>
             </div>
             <div class="timeline-list">
@@ -125,7 +132,6 @@
 
         <section class="content-section" id="education">
             <div class="section-heading">
-                <p class="section-number">02</p>
                 <h2>Education</h2>
             </div>
             <div class="education-list">
@@ -181,7 +187,6 @@
 
         <section class="content-section" id="projects">
             <div class="section-heading">
-                <p class="section-number">03</p>
                 <h2>Projects</h2>
             </div>
             <div class="project-list">
@@ -206,23 +211,37 @@
             <div class="github-projects">
                 <div class="subsection-heading">
                     <h3>From GitHub</h3>
-                    <p>Placeholder: this row will list repositories pulled from GitHub</p>
                 </div>
                 <div class="repository-grid">
                     <article class="repository-card">
-                        <h4>[repository name]</h4>
-                        <p>Short repository description, pulled from GitHub.</p>
-                        <p class="repository-meta">Python <span>★ 0</span> <span>Updated recently</span></p>
+                        <h4><a href="https://github.com/livlutz/INF1304-T2" target="_blank" rel="noreferrer">Quitute nas Nuvens</a></h4>
+                        <p>A Django marketplace for a virtual bakery, with product reservations, stock management, and AWS-powered email notifications.</p>
+                        <p class="repository-meta"><span>Python · Django · MySQL · AWS</span><span>Team project</span></p>
                     </article>
                     <article class="repository-card">
-                        <h4>[repository name]</h4>
-                        <p>Short repository description, pulled from GitHub.</p>
-                        <p class="repository-meta">C <span>★ 0</span> <span>Updated recently</span></p>
+                        <h4><a href="https://github.com/livlutz/INF1304-T1" target="_blank" rel="noreferrer">Kafka Smart Factory</a></h4>
+                        <p>A sensor-monitoring system using a Dockerized Kafka cluster for event streaming, consumer load balancing, failover, and anomaly alerts.</p>
+                        <p class="repository-meta"><span>Java · Python · Kafka · Docker</span><span>Team project</span></p>
                     </article>
-                    <article class="repository-card repository-card-wide">
-                        <h4>[repository name]</h4>
-                        <p>Short repository description, pulled from GitHub.</p>
-                        <p class="repository-meta">TypeScript <span>★ 0</span> <span>Updated recently</span></p>
+                    <article class="repository-card">
+                        <h4><a href="https://github.com/livlutz/INF1407-T2-frontend" target="_blank" rel="noreferrer">Receitinhas da Vovó · Frontend</a></h4>
+                        <p>The user-facing frontend for a recipe-sharing platform, connected to a separate Django backend.</p>
+                        <p class="repository-meta"><span>TypeScript · JavaScript · CSS</span><span>Team project</span></p>
+                    </article>
+                    <article class="repository-card">
+                        <h4><a href="https://github.com/livlutz/INF1407-T2-backend" target="_blank" rel="noreferrer">Receitinhas da Vovó · Backend</a></h4>
+                        <p>The Django backend for a recipe-sharing platform, handling user and recipe management for the separate frontend.</p>
+                        <p class="repository-meta"><span>Python · Django · API</span><span>Team project</span></p>
+                    </article>
+                    <article class="repository-card">
+                        <h4><a href="https://github.com/livlutz/INF1636-WAR" target="_blank" rel="noreferrer">War · Local Multiplayer Game</a></h4>
+                        <p>A Java implementation of the War board game, covering card distribution, army movement, attacks, dice rolls, and victory conditions.</p>
+                        <p class="repository-meta"><span>Java</span><span>Team project</span></p>
+                    </article>
+                    <article class="repository-card">
+                        <h4><a href="https://github.com/ricleta/INF1416-Trabalho3" target="_blank" rel="noreferrer">Digital Vault and Log Reader</a></h4>
+                        <p>A Java digital vault application with multi-step login and TOTP support, alongside a companion tool for reading vault logs.</p>
+                        <p class="repository-meta"><span>Java · Maven · TOTP</span><span>Team project</span></p>
                     </article>
                 </div>
             </div>
@@ -230,7 +249,6 @@
 
         <section class="content-section" id="publications">
             <div class="section-heading">
-                <p class="section-number">04</p>
                 <h2>Publications</h2>
             </div>
             <div class="publication-list">
@@ -260,7 +278,6 @@
 
         <section class="content-section" id="skills">
             <div class="section-heading">
-                <p class="section-number">05</p>
                 <h2>Skills</h2>
             </div>
             <div class="skills-layout">
